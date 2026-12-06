@@ -1,7 +1,7 @@
 #if Foundation
 
     import Calendar_Gregorian
-    public import Jsonfeed_JSON_Feed
+    public import JSON_Feed
     import IETF_RFC_3339
     import IETF_RFC_3986_Foundation_Integration
     import IETF_RFC_5322

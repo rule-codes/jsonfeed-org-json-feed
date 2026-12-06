@@ -1,6 +1,6 @@
 #if Foundation
 
-    public import Jsonfeed_JSON_Feed
+    public import JSON_Feed
     import IETF_RFC_3986_Foundation_Integration
     import IETF_RFC_5646
     import IETF_RFC_3986

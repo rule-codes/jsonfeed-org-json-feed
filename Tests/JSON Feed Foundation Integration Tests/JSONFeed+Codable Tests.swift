@@ -2,8 +2,8 @@
 
     import Cardinal
     import Foundation
-    import Jsonfeed_JSON_Feed
-    import Jsonfeed_JSON_Feed_Foundation_Integration
+    import JSON_Feed
+    import JSON_Feed_Foundation_Integration
     import IETF_RFC_5322
     import IETF_RFC_9110
     import Testing

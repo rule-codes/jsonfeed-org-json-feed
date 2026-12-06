@@ -2,5 +2,5 @@ version: 1
 builder:
   configs:
   - documentation_targets:
-    - Jsonfeed JSON Feed
-    - Jsonfeed JSON Feed Foundation Integration
+    - JSON Feed
+    - JSON Feed Foundation Integration
