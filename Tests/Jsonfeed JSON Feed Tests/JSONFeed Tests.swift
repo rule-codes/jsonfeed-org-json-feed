@@ -1,9 +1,9 @@
 import Cardinal
-import Jsonfeed_JSON_Feed
 import IETF_RFC_3986
 import IETF_RFC_5322
 import IETF_RFC_5646
 import IETF_RFC_9110
+import Jsonfeed_JSON_Feed
 import Testing
 
 @Suite
