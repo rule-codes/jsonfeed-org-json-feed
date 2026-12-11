@@ -131,7 +131,6 @@
 
     extension JSONFeed.Item {
 
-        /// The language tag, or nil when the member is missing or is no valid tag: an invalid tag is left out.
         fileprivate static func language(
             in container: KeyedDecodingContainer<CodingKeys>
         ) -> IETF.RFC.`5646`.Tag? {

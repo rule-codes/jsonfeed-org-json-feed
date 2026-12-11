@@ -4,7 +4,7 @@ public import IETF_RFC_9110
 
 extension JSONFeed {
 
-    public struct Attachment: Hashable, Sendable {
+    @frozen public struct Attachment: Hashable, Sendable {
 
         public let url: IETF.RFC.`3986`.URI
 
